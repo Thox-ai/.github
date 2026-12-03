@@ -171,7 +171,7 @@ THOX-trained models for ThoxOS kernel and operating-system work, released as ope
 | --- | --- | --- |
 | [ThoxOS-Kernel-27B](https://huggingface.co/Thox-ai/ThoxOS-Kernel-27B) | Host-tier teacher, user-swappable in the ThoxOS kernel-model slot | GATE-PASSED 41/49 (final-answer scope; raw verdict on the card) |
 | [ThoxOS-Kernel-4B](https://huggingface.co/Thox-ai/ThoxOS-Kernel-4B) | ThoxMini / ThoxClip resident student | Documented baseline, not gate-passed (44/49, safety bars printed on the card) |
-| [ThoxOS-Kernel-0.8B](https://huggingface.co/Thox-ai/ThoxOS-Kernel-0.8B) | ThoxAir / ThoxKey triage student | GATE-PASSED 37/49, zero hard failures |
+| [ThoxOS-Kernel-0.8B](https://huggingface.co/Thox-ai/ThoxOS-Kernel-0.8B) | ThoxAir / ThoxKey triage student | GATE49 37/49 with zero hard failures (Nov 1); 27/49 on the Nov 8 normalized-path re-measure, divergence under review |
 
 ```bash
 ollama run Thox-ai/thoxos-kernel-27b
