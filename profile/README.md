@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://cdn-uploads.huggingface.co/production/uploads/66620111a7cd190bd57012e8/wbazG4p8_U7l7jk7osfqf.png" alt="THOX.ai" width="100%">
+<img src="https://github.com/Thox-ai/.github/blob/d0cf44923d9cdc9f5313d426d07995c6c9cb0cc9/profile/private-AI-hardware-banner.png" alt="THOX.ai" width="100%">
 <h1>THOX.ai</h1>
 
 **Private, local-first AI: four devices, the models that run on them, and the mesh that connects them.**
